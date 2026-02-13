@@ -1,0 +1,141 @@
+body {
+  font-family: 'Oswald', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a2a66, #1e4fa1);
+  position: relative;
+}
+
+/* ESCUDO DE FONDO */
+body::before {
+  content: "";
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 500px;
+  height: 500px;
+  background: url("/imagenes/escudo.png") no-repeat center;
+  background-size: contain;
+  opacity: 0.08;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+
+/* TÍTULO */
+.titulo {
+  text-align: center;
+  padding: 20px;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
+
+/* GRID PRINCIPAL */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+}
+
+/* CARD JUGADOR */
+.card {
+  background: white;
+  color: black;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  border: 4px solid #f5c518;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGEN CARD */
+.card img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  background-color: #fff;
+}
+
+/* NOMBRE */
+.nombre {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+/* DORSAL */
+.dorsal {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e4fa1;
+  margin-top: 5px;
+}
+
+
+/*      PÁGINA DE DETALLE        */
+
+.detalle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.detalle-card {
+  background-color: white;
+  width: 400px;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* TÍTULO DETALLE */
+.detalle-card h1 {
+  margin-bottom: 15px;
+  color: #1e4fa1;
+  font-weight: 700;
+  font-size: 32px;
+  letter-spacing: 3px;
+}
+
+/* IMAGEN DETALLE */
+.detalle-img {
+  width: 280px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+/* TEXTO DETALLE */
+.detalle-card p {
+  margin: 8px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+/* BOTÓN VOLVER */
+.volver-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #1e4fa1;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.volver-btn:hover {
+  background-color: #163a7a;
+}
